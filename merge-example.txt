@@ -1,1 +1,1 @@
-Initial text for merge example. 
+Text merge-tasks branch. 
