@@ -1,1 +1,1 @@
-Initial text for merge example. 
+Text form merge-notes branch. 
