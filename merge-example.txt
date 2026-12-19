@@ -1,5 +1,2 @@
-<<<<<<< HEAD
-Text merge-tasks branch. 
-=======
-Text form merge-notes branch. 
->>>>>>> merge-notes
+Text merge-tasks branch.
+Text from merge-notes branch.
